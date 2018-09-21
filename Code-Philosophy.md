@@ -50,3 +50,12 @@ Code maintenance is important and serves two functions:
 1. Make sure the code is easy to read so logic is easy to understand
 2. Make sure that code is written in the same way, so that bugs are easier to catch.
 
+With regards to code style, I suggest we follow the google code style as best we can [Google Code Style](http://google.github.io/styleguide/javaguide.html). I leave it to the Programming leads and members to figure out how strict they want to be to this style.
+
+With regards to how we should write our code, I suggest we follow the following process:
+1. Write an issue that describes the change you wish to make.
+2. Get someone to review and give you a thumbs up on the issue. This ensures that someone else thinks this is a good idea, and also builds awareness of the fix you're trying to do. If no one is willing to give you a thumbs up, don't worry, keep on going, but just remember that you may have to spend more time convincing your team members why the change is necessary.
+3. Write the code with comments that describe the changes. Block comments are great for describing the purpose of the code.
+4. When you create the PR, make sure to link the issue you wrote in step 1.
+
+This will help document all the changes and why they were added or removed.
