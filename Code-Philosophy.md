@@ -1,6 +1,6 @@
 # Coding a FRC robot
 
-Welcome! This page is intended to provide a framework for how you should think about the code in this repo. The guidelines listed below talk about the process for how code should be submitted, how it will be deployed, and to what standard the code should be maintained. I will also list out the learning goals for this project.
+Welcome! This page is intended to provide a framework for how you should think about the code in this repo. The guidelines listed below talk about the process for how code should be **submitted**, how it will be **deployed**, and to what standard the code should be **maintained**. I will also list out the learning goals for this project.
 
 ## How should code be submitted?
 
@@ -22,4 +22,31 @@ In this repo, we are going to follow the Pull Request workflow for working with 
 10. Ask your friends in programming to review your code. When 2 people approve your code, congrats! Its ready to merge into master.
 11. Press the merge button and see your dreams come true!
 
-We'll talk about the "deployment" process later in this document!
+## How should it be deployed?
+
+Code deployment should be the way we do real life testing on the robot. Ideally, we also have some local testing (like JUnit or integration tests). However, that may take some time to setup and get right, so for now we're just going to use the robot for testing. The computer with the driver station is going to be our _Production Deployment Robot_. We will use it to deploy the _working master copy_ of the code to the robot.
+
+Here are the steps:
+
+1. Checkout master on the deploy computer.
+2. `git pull origin master` on the master branch to update to the most recent version.
+3. Open the code in eclipse, and deploy the code to the robot.
+4. Go to the driver station to proceed with testing.
+
+### Testing code before deploying
+Sometimes you need to test your code when its in a branch before you can merge it in. Because we don't have unit testing, we might want to deploy the `branch` code to test it. In this case, instead of checking out and updating master on the deploy machine, we would checkout the branch we want to test.
+
+For example:
+
+1. Checkout BRANCH_NAME on the deploy computer.
+2. `git pull origin BRANCH_NAME` to make sure you're up to date.
+3. Open the code in eclipse and deploy the code.
+4. Update the PR that is attached to the code with details about the results of the test. This should be written well enough that someone that didn't write your code can understand what happened and why.
+5. Wait for approvals!
+
+## What standard should we hold our code to?
+
+Code maintenance is important and serves two functions:
+1. Make sure the code is easy to read so logic is easy to understand
+2. Make sure that code is written in the same way, so that bugs are easier to catch.
+
