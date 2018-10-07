@@ -8,6 +8,9 @@ In this repo, we are going to follow the Pull Request workflow for working with 
 
 **Prerequisite**:
 0. Download the code via a `git clone` to your local machine.
+```
+git clone https://github.com/6238/2018-robot-code.git
+```
 ---------------
 **Normal Flow**
 1. `git checkout master && git pull origin master` to refresh your local master state.
